@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend Practice working lecture 1 Chai and Code",
+  "keywords": [
+    "node",
+    "chai",
+    "backend",
+    "lecture",
+    "1"
+  ],
+  "license": "ISC",
+  "author": "Aditya",
+  "type": "commonjs",
+  "main": "backend.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2"
+  }
+}
